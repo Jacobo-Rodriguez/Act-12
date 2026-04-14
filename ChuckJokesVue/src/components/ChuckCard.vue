@@ -27,7 +27,6 @@ export default {
   border-radius: 20px;
   overflow: hidden;
 
-  /* Glass effect */
   background: rgba(255, 255, 255, 0.05);
   backdrop-filter: blur(12px);
 
